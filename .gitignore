@@ -1,0 +1,14 @@
+# Python virtual environments
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Instruction File
+Coffee+Machine+Program+Requirements.pdf
+
